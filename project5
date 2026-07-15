@@ -1,0 +1,42 @@
+print("smart school day planner")
+print("answer 3 quick questions and I will plan your day")
+
+day=input("what day is it ? monday to sunday").strip().lower()
+weather=input("what is the weather? sunny or rainy or cloudy").strip().lower()
+homework=input("is your homework done? yes or no ").strip().lower()
+
+print(" your plan for ",day)
+
+#checking if elif else condition 
+if day in("saturday","sunday"):
+    print("day type weekend,enjoy your free time")
+elif day=="monday":
+    print("day type is first day of the week,pack your weekly planner")
+elif day=="friday":
+    print("day type is last school day,return libary books today")
+elif day in("tuesday","wednesday","thursday"):
+    print("day type is regular school day,stay focused")
+else:
+    print("day not recocnised,please check your input")
+
+#checking And opretor
+if weather=="sunny" and homework=="yes":
+    print("after school head to the park and enjoy your day")
+
+#checking or opretor
+if weather=="rainy" or weather=="cloudy":
+    print("pack your umbrella, you may get wet outside")
+
+#checking not opretor
+if not (homework=="yes"):
+    print("homework not done yet,finish it before going out")
+
+#combining And+or+not together 
+if weather=="rainy" and not (homework=="yes"):
+    print("stay in and finish homework and then watch favroite show")
+elif weather=="sunny" and homework=="yes" and not (day in("saturday","sunday")):
+    print("all set for a great school day")
+elif day in ("saturday","sunday") and weather=="sunny":
+    print("perfect weekend weather, head outside and have fun")
+
+print("plan complete have a wonderfull day")
